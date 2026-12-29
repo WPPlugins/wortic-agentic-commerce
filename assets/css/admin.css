@@ -1,0 +1,243 @@
+/*
+ * Wortic Agentic Commerce, admin screen.
+ * Wortic identity inside wp-admin: ink #0e1730, one accent (#1d59f0), white glass cards over the soft blue aurora,
+ * sans-serif type of the system. Built on wp-admin components (nav-tab, form-table, widefat, button).
+ */
+.wortic-ac {
+	--wac-ink: #0e1730;
+	--wac-muted: #4a5578;
+	--wac-accent: #1d59f0;
+	--wac-line: rgba(14, 23, 48, 0.1);
+	--wac-card: rgba(255, 255, 255, 0.86);
+	--wac-ok: #12715b;
+	--wac-warn: #a2410c;
+	--wac-radius: 16px;
+	color: var(--wac-ink);
+	max-width: 1180px;
+}
+
+.wortic-ac__head {
+	display: flex;
+	align-items: center;
+	gap: 20px;
+	margin: 12px 0 16px;
+	padding: 20px 24px;
+	border-radius: var(--wac-radius);
+	background:
+		radial-gradient(120% 140% at 0% 0%, rgba(42, 194, 243, 0.22) 0%, rgba(42, 194, 243, 0) 55%),
+		radial-gradient(120% 160% at 100% 0%, rgba(0, 73, 255, 0.18) 0%, rgba(0, 73, 255, 0) 60%),
+		#eaf0fb;
+	border: 1px solid var(--wac-line);
+}
+
+.wortic-ac__head img {
+	display: block;
+	height: auto;
+	flex: none;
+}
+
+.wortic-ac__head h1 {
+	margin: 0 0 4px;
+	padding: 0;
+	font-size: 22px;
+	font-weight: 600;
+	line-height: 1.25;
+	color: var(--wac-ink);
+}
+
+.wortic-ac__head p {
+	margin: 0;
+	font-size: 14px;
+	color: var(--wac-muted);
+}
+
+.wortic-ac__tabs .nav-tab-active,
+.wortic-ac__tabs .nav-tab-active:focus,
+.wortic-ac__tabs .nav-tab-active:hover {
+	border-bottom-color: #f0f0f1;
+	color: var(--wac-accent);
+}
+
+.wortic-ac__body {
+	margin-top: 16px;
+}
+
+.wortic-ac__card {
+	background: var(--wac-card);
+	border: 1px solid var(--wac-line);
+	border-radius: var(--wac-radius);
+	padding: 20px 24px;
+	margin: 0 0 16px;
+	box-shadow: 0 1px 2px rgba(14, 23, 48, 0.04), 0 8px 24px rgba(14, 23, 48, 0.04);
+}
+
+.wortic-ac__card h2 {
+	margin: 0 0 8px;
+	font-size: 16px;
+	font-weight: 600;
+	color: var(--wac-ink);
+}
+
+.wortic-ac__card .form-table {
+	margin-top: 0;
+}
+
+.wortic-ac__grid {
+	display: grid;
+	grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+	gap: 16px;
+}
+
+.wortic-ac__grid > .wortic-ac__card {
+	margin: 0 0 16px;
+}
+
+.wortic-ac__stats {
+	display: grid;
+	grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+	gap: 16px;
+	margin-bottom: 16px;
+}
+
+.wortic-ac__stat {
+	display: flex;
+	flex-direction: column;
+	gap: 4px;
+	padding: 18px 20px;
+	background: var(--wac-card);
+	border: 1px solid var(--wac-line);
+	border-radius: var(--wac-radius);
+}
+
+.wortic-ac__stat-label {
+	font-size: 13px;
+	color: var(--wac-muted);
+}
+
+.wortic-ac__stat-value {
+	font-size: 26px;
+	font-weight: 600;
+	line-height: 1.2;
+	color: var(--wac-ink);
+	overflow-wrap: anywhere;
+}
+
+.wortic-ac__stat-hint {
+	font-size: 12px;
+	color: var(--wac-muted);
+}
+
+.wortic-ac__big {
+	margin: 4px 0;
+	font-size: 32px;
+	font-weight: 600;
+	line-height: 1.2;
+}
+
+.wortic-ac__big span {
+	font-size: 16px;
+	font-weight: 500;
+	color: var(--wac-muted);
+}
+
+.wortic-ac__steps {
+	list-style: none;
+	margin: 8px 0 16px;
+	padding: 0;
+	display: grid;
+	gap: 12px;
+}
+
+.wortic-ac__steps li {
+	display: flex;
+	gap: 12px;
+	align-items: flex-start;
+	margin: 0;
+}
+
+.wortic-ac__steps p {
+	margin: 2px 0 0;
+	color: var(--wac-muted);
+}
+
+.wortic-ac__dot {
+	flex: none;
+	width: 12px;
+	height: 12px;
+	margin-top: 4px;
+	border-radius: 50%;
+	border: 2px solid var(--wac-accent);
+	background: transparent;
+}
+
+.wortic-ac__steps .is-done .wortic-ac__dot {
+	background: var(--wac-accent);
+}
+
+.wortic-ac__copy {
+	display: flex;
+	gap: 8px;
+	align-items: center;
+	flex-wrap: wrap;
+}
+
+.wortic-ac__copy code,
+.wortic-ac code {
+	overflow-wrap: anywhere;
+}
+
+.wortic-ac__ok {
+	color: var(--wac-ok);
+}
+
+.wortic-ac__warn {
+	color: var(--wac-warn);
+}
+
+.wortic-ac__send label {
+	display: block;
+	margin-bottom: 4px;
+	font-weight: 600;
+}
+
+.wortic-ac__result:empty {
+	display: none;
+}
+
+.wortic-ac__result {
+	padding: 10px 12px;
+	border-radius: 10px;
+	background: #eaf0fb;
+	overflow-wrap: anywhere;
+}
+
+.wortic-ac .button-primary {
+	background: var(--wac-accent);
+	border-color: var(--wac-accent);
+}
+
+.wortic-ac .button-primary:hover,
+.wortic-ac .button-primary:focus {
+	background: #0049ff;
+	border-color: #0049ff;
+}
+
+.wortic-ac table.widefat {
+	border-radius: 10px;
+	overflow: hidden;
+}
+
+@media (max-width: 782px) {
+	.wortic-ac__head {
+		flex-direction: column;
+		align-items: flex-start;
+	}
+}
+
+.wortic-ac__card form .button + .button-link {
+	margin-left: 12px;
+}
+
+.wortic-ac .form-table .large-text {
+	max-width: 46em;
+}

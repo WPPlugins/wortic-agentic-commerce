@@ -1,0 +1,789 @@
+# Copyright (C) 2026 Wortic
+# This file is distributed under the GPLv2 or later.
+msgid ""
+msgstr ""
+"Project-Id-Version: Wortic Agentic Commerce 1.0.0\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/wortic-agentic-commerce\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"POT-Creation-Date: 2026-12-09T20:45:43+00:00\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"X-Generator: WP-CLI 2.12.0\n"
+"X-Domain: wortic-agentic-commerce\n"
+
+#. Plugin Name of the plugin
+#: wortic-agentic-commerce.php
+#: includes/wp/class-admin.php:36
+msgid "Wortic Agentic Commerce"
+msgstr ""
+
+#. Plugin URI of the plugin
+#: wortic-agentic-commerce.php
+msgid "https://watp.wortic.com/docs"
+msgstr ""
+
+#. Description of the plugin
+#: wortic-agentic-commerce.php
+msgid "Lets AI shopping agents find your products and pay for orders in USDC (x402), with every deal recorded and signed on WATP. Includes a wallet panel to check balance, receive, transfer and pay."
+msgstr ""
+
+#. Author of the plugin
+#: wortic-agentic-commerce.php
+#: includes/wp/class-admin.php:37
+#: includes/wp/class-admin.php:109
+msgid "Wortic"
+msgstr ""
+
+#. Author URI of the plugin
+#: wortic-agentic-commerce.php
+msgid "https://wortic.com.br/"
+msgstr ""
+
+#: includes/wp/class-admin.php:47
+#: includes/wp/class-admin.php:102
+msgid "Settings"
+msgstr ""
+
+#: includes/wp/class-admin.php:70
+msgid "Copied"
+msgstr ""
+
+#: includes/wp/class-admin.php:71
+msgid "No wallet in this browser. Open the link below in your wallet app to approve."
+msgstr ""
+
+#: includes/wp/class-admin.php:72
+msgid "The address must start with 0x and have 40 characters after it."
+msgstr ""
+
+#: includes/wp/class-admin.php:73
+msgid "Type an amount above zero, with up to 6 decimals."
+msgstr ""
+
+#: includes/wp/class-admin.php:74
+msgid "This payment request could not be read. Paste an ethereum: link or an address."
+msgstr ""
+
+#: includes/wp/class-admin.php:75
+msgid "The wallet in this browser is not the store wallet. Switch accounts to send from the store wallet."
+msgstr ""
+
+#: includes/wp/class-admin.php:76
+msgid "Sent to the network. Transaction:"
+msgstr ""
+
+#: includes/wp/class-admin.php:77
+msgid "The wallet did not send:"
+msgstr ""
+
+#: includes/wp/class-admin.php:78
+msgid "Confirm in your wallet:"
+msgstr ""
+
+#: includes/wp/class-admin.php:96
+#: includes/wp/class-admin.php:472
+msgid "You cannot manage this store."
+msgstr ""
+
+#: includes/wp/class-admin.php:99
+msgid "Overview"
+msgstr ""
+
+#: includes/wp/class-admin.php:100
+msgid "Wallet"
+msgstr ""
+
+#: includes/wp/class-admin.php:101
+msgid "Agents"
+msgstr ""
+
+#: includes/wp/class-admin.php:110
+msgid "Agentic Commerce"
+msgstr ""
+
+#: includes/wp/class-admin.php:110
+msgid "AI agents find your products, pay in USDC and every deal gets a signed receipt."
+msgstr ""
+
+#: includes/wp/class-admin.php:140
+msgid "Wallet balance"
+msgstr ""
+
+#: includes/wp/class-admin.php:140
+msgid "Add the wallet in Settings"
+msgstr ""
+
+#: includes/wp/class-admin.php:141
+msgid "Paid agent orders"
+msgstr ""
+
+#: includes/wp/class-admin.php:141
+msgid "last 100"
+msgstr ""
+
+#: includes/wp/class-admin.php:142
+msgid "WATP messages this month"
+msgstr ""
+
+#: includes/wp/class-admin.php:142
+msgid "no limit"
+msgstr ""
+
+#. translators: %s: plan limit.
+#: includes/wp/class-admin.php:142
+#, php-format
+msgid "of %s in the plan"
+msgstr ""
+
+#. translators: %s: plan limit.
+#: includes/wp/class-admin.php:142
+msgid "Connect your Wortic key"
+msgstr ""
+
+#. translators: %s: plan limit.
+#: includes/wp/class-admin.php:143
+#: includes/wp/class-admin.php:292
+msgid "Open to agents"
+msgstr ""
+
+#. translators: %s: plan limit.
+#: includes/wp/class-admin.php:143
+msgid "Yes"
+msgstr ""
+
+#. translators: %s: plan limit.
+#: includes/wp/class-admin.php:143
+msgid "No"
+msgstr ""
+
+#. translators: %s: plan limit.
+#: includes/wp/class-admin.php:143
+msgid "Taking orders"
+msgstr ""
+
+#. translators: %s: plan limit.
+#: includes/wp/class-admin.php:143
+msgid "Not taking orders"
+msgstr ""
+
+#: includes/wp/class-admin.php:147
+msgid "Connect your Wortic account key"
+msgstr ""
+
+#: includes/wp/class-admin.php:147
+msgid "Create it at app.wortic.com/api-dados. It records each deal on WATP with a signed receipt."
+msgstr ""
+
+#: includes/wp/class-admin.php:148
+msgid "Add the wallet that receives USDC"
+msgstr ""
+
+#: includes/wp/class-admin.php:148
+msgid "Use the same address you registered at Wortic. Only the public address is stored here."
+msgstr ""
+
+#: includes/wp/class-admin.php:149
+msgid "Open the store to agents"
+msgstr ""
+
+#: includes/wp/class-admin.php:149
+msgid "Turns on the catalog, the checkout for agents and /.well-known/ucp."
+msgstr ""
+
+#: includes/wp/class-admin.php:150
+msgid "List the store in the WATP registry"
+msgstr ""
+
+#: includes/wp/class-admin.php:150
+msgid "Agents that look for sellers on WATP find your store."
+msgstr ""
+
+#: includes/wp/class-admin.php:152
+msgid "Get ready in four steps"
+msgstr ""
+
+#: includes/wp/class-admin.php:154
+msgid "(done)"
+msgstr ""
+
+#: includes/wp/class-admin.php:154
+msgid "(to do)"
+msgstr ""
+
+#: includes/wp/class-admin.php:156
+#: includes/wp/class-admin.php:165
+msgid "Open settings"
+msgstr ""
+
+#: includes/wp/class-admin.php:157
+msgid "Latest agent orders"
+msgstr ""
+
+#: includes/wp/class-admin.php:165
+msgid "No wallet yet"
+msgstr ""
+
+#: includes/wp/class-admin.php:165
+msgid "Add the address that receives USDC in Settings to see the balance, receive, transfer and pay."
+msgstr ""
+
+#: includes/wp/class-admin.php:171
+msgid "Balance"
+msgstr ""
+
+#. translators: %s: error code.
+#: includes/wp/class-admin.php:176
+#, php-format
+msgid "The network did not answer (%s). Try again."
+msgstr ""
+
+#: includes/wp/class-admin.php:178
+msgid "test network, no real money"
+msgstr ""
+
+#: includes/wp/class-admin.php:181
+msgid "Refresh"
+msgstr ""
+
+#: includes/wp/class-admin.php:181
+msgid "Full history on the network"
+msgstr ""
+
+#: includes/wp/class-admin.php:184
+msgid "Add balance"
+msgstr ""
+
+#: includes/wp/class-admin.php:184
+msgid "Send USDC to this address, on this network only:"
+msgstr ""
+
+#: includes/wp/class-admin.php:185
+#: includes/wp/class-admin.php:254
+msgid "Copy"
+msgstr ""
+
+#: includes/wp/class-admin.php:187
+msgid "Open in a wallet app"
+msgstr ""
+
+#: includes/wp/class-admin.php:191
+msgid "Transfer"
+msgstr ""
+
+#: includes/wp/class-admin.php:191
+msgid "Send USDC from the store wallet to another address. You approve in your own wallet; the plugin never sees your key."
+msgstr ""
+
+#: includes/wp/class-admin.php:192
+msgid "Pay"
+msgstr ""
+
+#: includes/wp/class-admin.php:192
+msgid "Paste a payment request (an ethereum: link) or an address, check the amount and approve in your wallet."
+msgstr ""
+
+#: includes/wp/class-admin.php:195
+msgid "Statement: received from agents"
+msgstr ""
+
+#: includes/wp/class-admin.php:198
+msgid "No agent payments yet."
+msgstr ""
+
+#: includes/wp/class-admin.php:200
+#: includes/wp/class-admin.php:325
+msgid "Date"
+msgstr ""
+
+#: includes/wp/class-admin.php:200
+#: includes/wp/class-admin.php:325
+msgid "Order"
+msgstr ""
+
+#: includes/wp/class-admin.php:200
+msgid "USDC"
+msgstr ""
+
+#: includes/wp/class-admin.php:200
+msgid "Store total"
+msgstr ""
+
+#: includes/wp/class-admin.php:200
+msgid "Paid by"
+msgstr ""
+
+#: includes/wp/class-admin.php:200
+msgid "Transaction"
+msgstr ""
+
+#: includes/wp/class-admin.php:223
+msgid "Payment request or address"
+msgstr ""
+
+#: includes/wp/class-admin.php:225
+msgid "Send to (address)"
+msgstr ""
+
+#: includes/wp/class-admin.php:227
+msgid "Amount in USDC"
+msgstr ""
+
+#: includes/wp/class-admin.php:228
+msgid "Review and pay"
+msgstr ""
+
+#: includes/wp/class-admin.php:228
+msgid "Review and send"
+msgstr ""
+
+#: includes/wp/class-admin.php:233
+msgid "Wortic Bank account in reais"
+msgstr ""
+
+#: includes/wp/class-admin.php:233
+msgid "Balance, statement and Pix of your account in reais are in the Wortic app, with your login."
+msgstr ""
+
+#: includes/wp/class-admin.php:233
+msgid "Open Wortic Bank"
+msgstr ""
+
+#: includes/wp/class-admin.php:240
+msgid "UCP profile"
+msgstr ""
+
+#: includes/wp/class-admin.php:241
+msgid "UCP profile (REST)"
+msgstr ""
+
+#: includes/wp/class-admin.php:242
+msgid "Catalog search"
+msgstr ""
+
+#: includes/wp/class-admin.php:243
+msgid "Checkout for agents"
+msgstr ""
+
+#: includes/wp/class-admin.php:244
+msgid "Product feed (ACP)"
+msgstr ""
+
+#: includes/wp/class-admin.php:246
+msgid "Where agents find your store"
+msgstr ""
+
+#: includes/wp/class-admin.php:248
+msgid "Closed to agents. Turn it on in Settings."
+msgstr ""
+
+#: includes/wp/class-admin.php:258
+#: includes/wp/class-admin.php:303
+msgid "WATP registry"
+msgstr ""
+
+#. translators: %s: node id.
+#: includes/wp/class-admin.php:260
+#, php-format
+msgid "Your store is the node %s. While listed, agents that search WATP for sellers see it. The plugin repeats the listing twice a day."
+msgstr ""
+
+#. translators: 1: date and time, 2: result.
+#: includes/wp/class-admin.php:264
+#, php-format
+msgid "Last listing: %1$s (%2$s)."
+msgstr ""
+
+#. translators: 1: date and time, 2: result.
+#: includes/wp/class-admin.php:264
+msgid "listed"
+msgstr ""
+
+#: includes/wp/class-admin.php:269
+msgid "List now"
+msgstr ""
+
+#: includes/wp/class-admin.php:271
+msgid "Needs the key, the store open to agents and the registry option on."
+msgstr ""
+
+#: includes/wp/class-admin.php:274
+msgid "Agent orders and their signed receipts"
+msgstr ""
+
+#: includes/wp/class-admin.php:281
+msgid "Wortic account"
+msgstr ""
+
+#: includes/wp/class-admin.php:282
+#: includes/wp/class-admin.php:389
+msgid "Account key"
+msgstr ""
+
+#: includes/wp/class-admin.php:283
+msgid "Created at app.wortic.com/api-dados. Leave empty to keep the current one."
+msgstr ""
+
+#: includes/wp/class-admin.php:285
+msgid "Remove the saved key"
+msgstr ""
+
+#: includes/wp/class-admin.php:288
+#: includes/wp/class-admin.php:390
+msgid "Store id on WATP"
+msgstr ""
+
+#: includes/wp/class-admin.php:288
+msgid "Lowercase letters, numbers, dots and dashes."
+msgstr ""
+
+#: includes/wp/class-admin.php:291
+msgid "Receiving from agents"
+msgstr ""
+
+#: includes/wp/class-admin.php:292
+msgid "Agents can read the catalog and buy"
+msgstr ""
+
+#: includes/wp/class-admin.php:293
+#: includes/wp/class-admin.php:391
+msgid "Network"
+msgstr ""
+
+#: includes/wp/class-admin.php:295
+msgid "test"
+msgstr ""
+
+#: includes/wp/class-admin.php:297
+msgid "Start on Base Sepolia (test). Move to Base when the facilitator for real money is set."
+msgstr ""
+
+#: includes/wp/class-admin.php:298
+#: includes/wp/class-admin.php:392
+msgid "Receiving wallet (USDC)"
+msgstr ""
+
+#: includes/wp/class-admin.php:298
+msgid "Public address only (0x…). Use the one registered at Wortic."
+msgstr ""
+
+#: includes/wp/class-admin.php:299
+#: includes/wp/class-admin.php:393
+msgid "x402 facilitator"
+msgstr ""
+
+#: includes/wp/class-admin.php:299
+msgid "It checks the agent signature and settles on chain. x402.org serves only the test network."
+msgstr ""
+
+#: includes/wp/class-admin.php:300
+msgid "Facilitator authorization"
+msgstr ""
+
+#: includes/wp/class-admin.php:300
+msgid "Only if your facilitator asks for it (sent as the Authorization header). Leave empty to keep."
+msgstr ""
+
+#: includes/wp/class-admin.php:301
+#: includes/wp/class-admin.php:394
+msgid "Ask a person above"
+msgstr ""
+
+#: includes/wp/class-admin.php:301
+msgid "Orders above this total (store currency) wait for a person to pay at the order page. Empty: agents can pay any order."
+msgstr ""
+
+#: includes/wp/class-admin.php:302
+#: includes/wp/class-admin.php:395
+msgid "Minutes to pay"
+msgstr ""
+
+#: includes/wp/class-admin.php:302
+msgid "After this, the unpaid agent order is cancelled. From 5 to 1440."
+msgstr ""
+
+#: includes/wp/class-admin.php:303
+msgid "List the store name and address in the public WATP registry"
+msgstr ""
+
+#: includes/wp/class-admin.php:305
+msgid "Save"
+msgstr ""
+
+#: includes/wp/class-admin.php:310
+msgid "Check the connection"
+msgstr ""
+
+#: includes/wp/class-admin.php:310
+msgid "Reads the plan usage with your key and the WATP node key. Nothing is recorded."
+msgstr ""
+
+#: includes/wp/class-admin.php:311
+msgid "Check now"
+msgstr ""
+
+#: includes/wp/class-admin.php:322
+msgid "No agent orders yet."
+msgstr ""
+
+#: includes/wp/class-admin.php:325
+msgid "Agent"
+msgstr ""
+
+#: includes/wp/class-admin.php:325
+msgid "Total"
+msgstr ""
+
+#: includes/wp/class-admin.php:325
+msgid "Status"
+msgstr ""
+
+#: includes/wp/class-admin.php:327
+msgid "WATP"
+msgstr ""
+
+#. translators: %d: number of recorded messages.
+#: includes/wp/class-admin.php:339
+#, php-format
+msgid "%d message"
+msgid_plural "%d messages"
+msgstr[0] ""
+msgstr[1] ""
+
+#: includes/wp/class-admin.php:343
+msgid "Check receipts"
+msgstr ""
+
+#. translators: %s: list of field names.
+#: includes/wp/class-admin.php:404
+#, php-format
+msgid "Saved, except these fields, which kept the old value: %s."
+msgstr ""
+
+#: includes/wp/class-admin.php:406
+msgid "Saved."
+msgstr ""
+
+#. translators: 1: messages used this month, 2: first characters of the node key.
+#: includes/wp/class-admin.php:419
+#, php-format
+msgid "Connected. %1$d WATP messages this month. Node key %2$s… loaded to check receipts."
+msgstr ""
+
+#: includes/wp/class-admin.php:421
+msgid "Save your account key first."
+msgstr ""
+
+#. translators: %s: error code.
+#: includes/wp/class-admin.php:424
+#, php-format
+msgid "WATP refused the key (%s). Check it at app.wortic.com/api-dados."
+msgstr ""
+
+#: includes/wp/class-admin.php:433
+msgid "Listed in the WATP registry for the next 26 hours."
+msgstr ""
+
+#. translators: %s: error code.
+#: includes/wp/class-admin.php:436
+#, php-format
+msgid "The registry did not accept the listing (%s)."
+msgstr ""
+
+#. translators: %s: balance.
+#: includes/wp/class-admin.php:446
+#, php-format
+msgid "Balance read from the network: %s USDC."
+msgstr ""
+
+#. translators: %s: error code.
+#: includes/wp/class-admin.php:449
+#, php-format
+msgid "The network did not answer (%s)."
+msgstr ""
+
+#: includes/wp/class-admin.php:459
+msgid "Order not found."
+msgstr ""
+
+#: includes/wp/class-admin.php:463
+msgid "the node did not answer"
+msgstr ""
+
+#: includes/wp/class-admin.php:463
+msgid "chain intact"
+msgstr ""
+
+#: includes/wp/class-admin.php:463
+msgid "chain broken"
+msgstr ""
+
+#. translators: 1: order number, 2: valid receipts, 3: total receipts, 4: chain state.
+#: includes/wp/class-admin.php:465
+#, php-format
+msgid "Order #%1$s: %2$d of %3$d receipts signed by the WATP node; %4$s."
+msgstr ""
+
+#: includes/wp/class-agent-api.php:263
+msgid "This store is not open to AI agents."
+msgstr ""
+
+#: includes/wp/class-agent-api.php:270
+msgid "Too many calls this minute. Try again shortly."
+msgstr ""
+
+#: includes/wp/class-checkout.php:27
+msgid "This store is not taking agent orders right now."
+msgstr ""
+
+#: includes/wp/class-checkout.php:31
+msgid "Send line_items: 1 to 50 items, each with item.id and quantity."
+msgstr ""
+
+#: includes/wp/class-checkout.php:45
+msgid "Product not found or not for sale."
+msgstr ""
+
+#: includes/wp/class-checkout.php:48
+msgid "This product has variants: send the variant id from the catalog."
+msgstr ""
+
+#: includes/wp/class-checkout.php:51
+msgid "Quantity must be between 1 and 999."
+msgstr ""
+
+#: includes/wp/class-checkout.php:54
+msgid "Not enough stock for this item."
+msgstr ""
+
+#: includes/wp/class-checkout.php:67
+msgid "These items ship: send fulfillment.address with country, region, locality, postal_code and street_address."
+msgstr ""
+
+#: includes/wp/class-checkout.php:71
+msgid "The store does not ship to this address."
+msgstr ""
+
+#: includes/wp/class-checkout.php:79
+msgid "USDC payment needs the store currency in USD or BRL, and the exchange rate is not available now."
+msgstr ""
+
+#: includes/wp/class-checkout.php:89
+msgid "The order could not be created."
+msgstr ""
+
+#: includes/wp/class-checkout.php:124
+#: includes/wp/class-gateway.php:19
+msgid "USDC paid by an AI agent (x402)"
+msgstr ""
+
+#. translators: 1: agent id, 2: USDC amount, 3: network name.
+#: includes/wp/class-checkout.php:149
+#, php-format
+msgid "Order opened by AI agent %1$s. Price: %2$s USDC on %3$s."
+msgstr ""
+
+#: includes/wp/class-checkout.php:177
+#: includes/wp/class-checkout.php:190
+#: includes/wp/class-checkout.php:302
+msgid "Checkout session not found."
+msgstr ""
+
+#: includes/wp/class-checkout.php:200
+msgid "This session is closed. Open a new one."
+msgstr ""
+
+#: includes/wp/class-checkout.php:203
+msgid "This order is above the store limit for agents: a person must finish it at continue_url."
+msgstr ""
+
+#: includes/wp/class-checkout.php:207
+msgid "The store payment settings changed. Open a new session."
+msgstr ""
+
+#. translators: %s: order number.
+#: includes/wp/class-checkout.php:210
+#, php-format
+msgid "Order %s"
+msgstr ""
+
+#: includes/wp/class-checkout.php:214
+msgid "Pay with x402: sign the transfer in PAYMENT-REQUIRED and send it in PAYMENT-SIGNATURE."
+msgstr ""
+
+#: includes/wp/class-checkout.php:218
+msgid "PAYMENT-SIGNATURE is not a base64 x402 v2 payment."
+msgstr ""
+
+#: includes/wp/class-checkout.php:222
+msgid "The signed payment does not match this order (network, token, receiver, amount or time)."
+msgstr ""
+
+#: includes/wp/class-checkout.php:230
+msgid "This payment is already being processed. Read the session again in a few seconds."
+msgstr ""
+
+#: includes/wp/class-checkout.php:240
+#: includes/wp/class-checkout.php:262
+msgid "The payment facilitator did not answer. Try again in a minute."
+msgstr ""
+
+#. translators: %s: reason code from the facilitator.
+#: includes/wp/class-checkout.php:247
+#, php-format
+msgid "Agent payment refused by the facilitator: %s."
+msgstr ""
+
+#: includes/wp/class-checkout.php:257
+msgid "The facilitator refused the payment."
+msgstr ""
+
+#: includes/wp/class-checkout.php:268
+msgid "The payment was valid but could not be settled on chain."
+msgstr ""
+
+#. translators: 1: USDC amount, 2: network, 3: transaction link.
+#: includes/wp/class-checkout.php:278
+#, php-format
+msgid "Paid by the agent: %1$s USDC on %2$s. Transaction: %3$s"
+msgstr ""
+
+#: includes/wp/class-checkout.php:305
+msgid "Cancelled by the AI agent."
+msgstr ""
+
+#: includes/wp/class-checkout.php:448
+msgid "Agent session expired without payment."
+msgstr ""
+
+#. translators: %d: number of items.
+#: includes/wp/class-checkout.php:527
+#, php-format
+msgid "Order with %d item"
+msgid_plural "Order with %d items"
+msgstr[0] ""
+msgstr[1] ""
+
+#: includes/wp/class-gateway.php:17
+msgid "Wortic: USDC paid by AI agents (x402)"
+msgstr ""
+
+#: includes/wp/class-gateway.php:18
+msgid "AI agents pay agent orders in USDC through x402. It does not show on the shop checkout. Settings are in the Wortic menu."
+msgstr ""
+
+#: includes/wp/class-gateway.php:34
+msgid "Open Wortic settings"
+msgstr ""
+
+#. translators: 1: WATP message type, 2: error code.
+#: includes/wp/class-ledger.php:40
+#, php-format
+msgid "WATP did not record %1$s (%2$s). The sale goes on; the trail of this order is incomplete."
+msgstr ""
+
+#: includes/wp/class-plugin.php:100
+msgid "Wortic Agentic Commerce needs WooCommerce active. Install or activate WooCommerce to use it."
+msgstr ""
